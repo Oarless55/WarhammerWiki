@@ -1,0 +1,35 @@
+[debug] [2026-06-08T19:28:23.298Z] ----------------------------------------------------------------------
+[debug] [2026-06-08T19:28:23.303Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\MONSTER\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js projects:list
+[debug] [2026-06-08T19:28:23.304Z] CLI Version:   15.19.1
+[debug] [2026-06-08T19:28:23.304Z] Platform:      win32
+[debug] [2026-06-08T19:28:23.304Z] Node Version:  v25.2.1
+[debug] [2026-06-08T19:28:23.304Z] Time:          Mon Jun 08 2026 22:28:23 GMT+0300 (GMT+03:00)
+[debug] [2026-06-08T19:28:23.305Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-06-08T19:28:23.309Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-06-08T19:28:23.344Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-06-08T19:28:23.577Z] Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (C:\Users\MONSTER\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async GoogleAuth._GoogleAuth_determineClient (C:\Users\MONSTER\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (C:\Users\MONSTER\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GoogleAuth.getAccessToken (C:\Users\MONSTER\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\google-auth-library\build\src\auth\googleauth.js:722:24)
+    at async autoAuth (C:\Users\MONSTER\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\requireAuth.js:28:19)
+    at async Object.requireAuth [as fn] (C:\Users\MONSTER\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\requireAuth.js:90:20)
+    at async C:\Users\MONSTER\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\command.js:278:17
+[error] 
+[error] Error: Failed to authenticate, have you run firebase login?
+[debug] [2026-06-08T19:28:23.600Z] *** [apiv2] error from fetch(https://firebase-public.firebaseio.com/cli.json, {"headers":{},"method":"GET"}): FetchError: request to https://firebase-public.firebaseio.com/cli.json failed, reason: write EPROTO 58120000:error:0A0003E7:SSL routines:tls_process_server_hello:invalid session id:openssl\ssl\statem\statem_clnt.c:1573:
+
+[warn] !  Unable to fetch the CLI MOTD and remote config. This is not a fatal error, but may indicate an issue with your network connection. 
+[debug] [2026-06-08T19:28:23.600Z] Failed to fetch MOTD FirebaseError: Failed to make request to https://firebase-public.firebaseio.com/cli.json
+[debug] [2026-06-08T19:28:23.865Z] Error: EBUSY: resource busy or locked, unlink 'C:\Users\MONSTER\Desktop\warhammer site\firebase-debug.log'
+    at Object.unlinkSync (node:fs:1918:11)
+    at process.<anonymous> (C:\Users\MONSTER\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\cli.js:44:16)
+    at process.emit (node:events:508:28)
+    at process.exit (node:internal/process/per_thread:236:15)
+    at Timeout._onTimeout (C:\Users\MONSTER\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\errorOut.js:20:17)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+[error] 
+[error] Error: An unexpected error has occurred.
